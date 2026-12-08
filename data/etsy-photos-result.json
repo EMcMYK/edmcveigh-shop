@@ -1,6 +1,6 @@
 {
-  "ranAt": "2026-12-08T16:30:40.617Z",
-  "dryRun": true,
+  "ranAt": "2026-12-08T16:31:54.940Z",
+  "dryRun": false,
   "results": [
     {
       "id": "pennsylvania-phan",
@@ -16,7 +16,8 @@
         "6_notebook.jpg",
         "7_pile.jpg"
       ],
-      "plan": "replace 8 photo(s) with 7"
+      "after": 7,
+      "cleanedUp": true
     },
     {
       "id": "basketball-jawn",
@@ -33,7 +34,8 @@
         "7_pile.jpg",
         "8_process.jpg"
       ],
-      "plan": "replace 8 photo(s) with 8"
+      "after": 8,
+      "cleanedUp": true
     },
     {
       "id": "bath-wooder",
@@ -49,7 +51,8 @@
         "6_notebook.jpg",
         "7_pile.jpg"
       ],
-      "plan": "replace 8 photo(s) with 7"
+      "after": 7,
+      "cleanedUp": true
     }
   ]
 }
