@@ -1,12 +1,12 @@
 {
-  "ranAt": "2026-10-31T21:50:47.813Z",
-  "dryRun": false,
+  "ranAt": "2026-12-08T16:30:40.617Z",
+  "dryRun": true,
   "results": [
     {
-      "id": "philly-statue",
-      "listing_id": 4607232485,
+      "id": "pennsylvania-phan",
+      "listing_id": 4635369353,
       "ok": true,
-      "before": 0,
+      "before": 8,
       "photos": [
         "1_hero.jpg",
         "2_product.jpg",
@@ -14,18 +14,15 @@
         "4_laptop.jpg",
         "5_bottle.jpg",
         "6_notebook.jpg",
-        "7_pile.jpg",
-        "8_holographic.jpg",
-        "9_process.jpg"
+        "7_pile.jpg"
       ],
-      "after": 9,
-      "cleanedUp": true
+      "plan": "replace 8 photo(s) with 7"
     },
     {
-      "id": "philly-hockey-emblem",
-      "listing_id": 4607255056,
+      "id": "basketball-jawn",
+      "listing_id": 4635369907,
       "ok": true,
-      "before": 0,
+      "before": 8,
       "photos": [
         "1_hero.jpg",
         "2_product.jpg",
@@ -34,10 +31,25 @@
         "5_bottle.jpg",
         "6_notebook.jpg",
         "7_pile.jpg",
-        "8_holographic.jpg"
+        "8_process.jpg"
       ],
-      "after": 8,
-      "cleanedUp": true
+      "plan": "replace 8 photo(s) with 8"
+    },
+    {
+      "id": "bath-wooder",
+      "listing_id": 4635375058,
+      "ok": true,
+      "before": 8,
+      "photos": [
+        "1_hero.jpg",
+        "2_product.jpg",
+        "3_size.jpg",
+        "4_laptop.jpg",
+        "5_bottle.jpg",
+        "6_notebook.jpg",
+        "7_pile.jpg"
+      ],
+      "plan": "replace 8 photo(s) with 7"
     }
   ]
 }
